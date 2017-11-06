@@ -33,7 +33,11 @@ Version 3 - added security feature(authentication) but more complex to configure
 ##cacti device down
 
 ufw allow snmp/udp
+
 vim etc/snmp/snmpd.conf
+
 rocommunity public
+
 agentaddress udp:127.0.0.1 comment in
+
 agentaddress udp:161 comment out
