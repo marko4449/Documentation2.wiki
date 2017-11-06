@@ -16,5 +16,7 @@ GET NEXT - retrieves the next value in the MIB tree
 # Version comparison
 
 Version 1,2 - poor security, authentication is performed by a community string(factory shipped machines have a read only string set as "public").
+
 Version 2c - most commonly used, enhanced protocol handling.
+
 Version 3 - added security feature(authentication) but more complex to configure.
