@@ -1,16 +1,25 @@
 # placeholder
 
 SNMP works on port 161 UDP, operates in the application layer.
+
 Traps and InformRequests work on port 162.
+
 Trap- when the information is sent to the server without a query. For example: a machine is down. 
+
 InformRequests - Since UDP doesn't confirm that a packet is sent back then this is where informrequest comes in. It fixes this by sending back an aknowledgement receipt.
+
 Agent - a process that monitors devices for problems and sends alerts to a monitoring station.
 community strings - similar to passwords.
+
 polling - nms that asks devices for their status
+
 management station - software configure to receive and collect information sent from SNMP agents.
+
 Management information base(MIB) - database used for managing the entities in a communication network.
+
 ## Commands
 GET - request sent by the manager
+
 GET NEXT - retrieves the next value in the MIB tree
 
 # Version comparison
