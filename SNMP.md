@@ -58,6 +58,6 @@ testing if it was setup properly.
 `snmpwalk -u $kasutaja -A $parool -a MD5 -l authnoPriv $ip -v3`
 
 
->     **noAuthNoPriv **- This security level simply means that there is no authentication password exchanged and the communications between the agent and the server are not encrypted. The SNMP requests are authorized based on a simple username string match.
->     **authNoPriv **- password authentication is used based on either MD5 or SHA hash authentication and no encryption is used for communications between the devices.
->     **authPriv **- authentication is hash based the same as #2 but the communications between the agent and the server are also encrypted. the encryption of the traffic between the two nodes will required a crypto software image on the devices.
+**noAuthNoPriv ** - This security level simply means that there is no authentication password exchanged and the communications between the agent and the server are not encrypted. The SNMP requests are authorized based on a simple username string match.
+**authNoPriv ** - password authentication is used based on either MD5 or SHA hash authentication and no encryption is used for communications between the devices.
+**authPriv ** - authentication is hash based the same as #2 but the communications between the agent and the server are also encrypted. the encryption of the traffic between the two nodes will required a crypto software image on the devices.
