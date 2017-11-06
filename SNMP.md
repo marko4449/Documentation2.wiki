@@ -22,7 +22,7 @@ GET - request sent by the manager
 
 GET NEXT - retrieves the next value in the MIB tree
 
-# Version comparison
+## Version comparison
 
 Version 1,2 - poor security, authentication is performed by a community string(factory shipped machines have a read only string set as "public").
 
