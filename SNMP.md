@@ -51,7 +51,7 @@ agentaddress udp:161 comment out
 
 `systemctl stop snmpd`
 
-`net-snmp-config --create-snmpv3-user -ro -A $kasutaja $parool`
+`net-snmp-config --create-snmpv3-user -ro -A $parool $kasutaja`
 
 testing if it was setup properly.
 
