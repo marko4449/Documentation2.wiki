@@ -29,3 +29,11 @@ Version 1,2 - poor security, authentication is performed by a community string(f
 Version 2c - most commonly used, enhanced protocol handling.
 
 Version 3 - added security feature(authentication) but more complex to configure.
+
+##cacti device down
+
+ufw allow snmp/udp
+vim etc/snmp/snmpd.conf
+rocommunity public
+agentaddress udp:127.0.0.1 comment in
+agentaddress udp:161 comment out
