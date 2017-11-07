@@ -65,3 +65,7 @@ testing if it was setup properly.
 > **authPriv** - authentication is hash based the same as #2 but the communications between the agent and the server are also encrypted. the encryption of the traffic between the two nodes will required a crypto software image on the devices.
 
 If the graphs arent showing at all(gray screen) check the rrdtool if its set to 1.2 not 1.0
+
+Centos snmp user file: **/var/lib/net-snmp/snmpd.conf**
+
+Debian snmp user file: **/var/lib/snmp/snmpd.conf**
