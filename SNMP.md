@@ -53,9 +53,13 @@ agentaddress udp:161 comment out
 
 `net-snmp-config --create-snmpv3-user -ro -A $parool $kasutaja`
 
+net-snmp-config --create-snmpv3-user -ro -a SHA -x $privpass -X AES -A $parool $kasutaja
+
+-ro = read only
+
 testing if it was setup properly.
 
-`snmpwalk -u $kasutaja -A $parool -a MD5 -l authnoPriv $ip -v3`
+`snmpwalk -u $kasutaja -A $parool -a MD5/SHA -l authnoPriv $ip -v3`
 
 
 > **noAuthNoPriv** - This security level simply means that there is no authentication password exchanged and the communications between the agent and the server are not encrypted. The SNMP requests are authorized based on a simple username string match.
