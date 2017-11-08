@@ -73,3 +73,11 @@ If the graphs arent showing at all(gray screen) check the rrdtool if its set to 
 Centos snmp user file: **/var/lib/net-snmp/snmpd.conf**
 
 Debian snmp user file: **/var/lib/snmp/snmpd.conf**
+
+## Opennms bugs
+
+If the dashboard isn't working the follow these instructions:
+    systemctl stop opennms
+    cd /usr/share/opennms/data
+    rm -rf *
+    systemctl start opennms
