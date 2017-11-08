@@ -78,7 +78,7 @@ Debian snmp user file: **/var/lib/snmp/snmpd.conf**
 
 If the dashboard isn't working the follow these instructions:
 
-`    systemctl stop opennms`
+    `systemctl stop opennms`
 
     `cd /usr/share/opennms/data`
 
