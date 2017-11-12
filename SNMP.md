@@ -99,3 +99,5 @@ Iptable
  `iptables -I INPUT -p tcp -m tcp --dport 8980 -j ACCEPT`
 
 ![kodune test](https://i.imgur.com/HEPS4Xo.png)
+
+![test2](https://i.imgur.com/ih1lgNV.png)
