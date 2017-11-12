@@ -93,3 +93,6 @@ If the dashboard isn't working then follow these instructions:
     `rm -rf *`
 
     `systemctl start opennms`
+
+Iptable
+ `iptables -I INPUT -p tcp -m tcp --dport 8980 -j ACCEPT`
