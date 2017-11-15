@@ -107,3 +107,5 @@ Iptable
 https://support.cumulusnetworks.com/hc/en-us/articles/207341008-Configuring-Net-SNMP-Event-Notification-Traps
 
 https://www.linuxquestions.org/questions/linux-networking-3/how-to-generate-snmptrap-every-minutes-761317/
+
+https://www.linuxquestions.org/questions/linux-server-73/sending-snmp-traps-849980/
