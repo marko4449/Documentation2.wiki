@@ -101,3 +101,5 @@ Iptable
 ![kodune test](https://i.imgur.com/HEPS4Xo.png)
 
 ![test2](https://i.imgur.com/ih1lgNV.png)
+
+`snmptrapd -A -Lf /var/log/snmptrapd.log -p /var/run/snmptrapd.pid`
