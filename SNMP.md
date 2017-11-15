@@ -103,3 +103,5 @@ Iptable
 ![test2](https://i.imgur.com/ih1lgNV.png)
 
 `snmptrapd -A -Lf /var/log/snmptrapd.log -p /var/run/snmptrapd.pid`
+
+https://support.cumulusnetworks.com/hc/en-us/articles/207341008-Configuring-Net-SNMP-Event-Notification-Traps
