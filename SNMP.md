@@ -101,6 +101,12 @@ If the dashboard isn't working then follow these instructions:
 
     `systemctl start opennms`
 
+Other potential fix is to enable cache clean
+
+vim /etc/opennms/system.properties
+
+karaf.clean.cache = true
+
 Iptable
 
  `iptables -I INPUT -p tcp -m tcp --dport 8980 -j ACCEPT`
