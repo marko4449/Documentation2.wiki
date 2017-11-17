@@ -114,3 +114,7 @@ https://support.cumulusnetworks.com/hc/en-us/articles/207341008-Configuring-Net-
 https://www.linuxquestions.org/questions/linux-networking-3/how-to-generate-snmptrap-every-minutes-761317/
 
 https://www.linuxquestions.org/questions/linux-server-73/sending-snmp-traps-849980/
+
+## Start page severity changes
+
+for the availablity view on the start page its <normal>99.99</normal>  &  <warning>97</warning> in categories.xml.
