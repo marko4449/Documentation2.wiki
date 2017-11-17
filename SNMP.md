@@ -89,6 +89,8 @@ Debian snmp user file: **/var/lib/snmp/snmpd.conf**
 
 ## Opennms bugs
 
+https://wiki.opennms.org/wiki/Upgrade_Guide:_20_to_21
+
 If the dashboard isn't working then follow these instructions:
 
     `systemctl stop opennms`
@@ -122,7 +124,3 @@ for the availablity view on the start page its <normal>99.99</normal>  &  <warni
 ### refresh rate change for nodes going up and down
 
 `vim /etc/opennms/poller-configuration.xml`
-
-## Bugs
-
-https://wiki.opennms.org/wiki/Upgrade_Guide:_20_to_21
