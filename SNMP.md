@@ -3,11 +3,10 @@
 
 `SNMPv3 authentication with clients `
 
-Create a script that overloads the system and the trap will send a notification to opennms.
 
 check why opennms takes too long to startup
 
-grafana
+`grafana`
 
 production server püsti
 
