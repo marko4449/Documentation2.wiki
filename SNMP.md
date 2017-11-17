@@ -7,6 +7,12 @@ Create a script that overloads the system and the trap will send a notification 
 
 check why opennms takes too long to startup
 
+grafana
+
+production server püsti
+
+refresh rate dashboardil muuta
+
 ### Notes
 SNMP works on port 161 UDP, operates in the application layer.
 
