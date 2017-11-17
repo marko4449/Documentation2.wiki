@@ -122,3 +122,7 @@ for the availablity view on the start page its <normal>99.99</normal>  &  <warni
 ### refresh rate change for nodes going up and down
 
 `vim /etc/opennms/poller-configuration.xml`
+
+## Bugs
+
+https://wiki.opennms.org/wiki/Upgrade_Guide:_20_to_21
