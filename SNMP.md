@@ -10,7 +10,7 @@ check why opennms takes too long to startup
 
 production server püsti
 
-refresh rate dashboardil muuta
+`refresh rate node leidmisel`
 
 ### Notes
 SNMP works on port 161 UDP, operates in the application layer.
