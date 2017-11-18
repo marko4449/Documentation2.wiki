@@ -1,5 +1,3 @@
-# OpenNMS install
-
 ## Postgresql installation
 
 `apt-get install postgresql`
