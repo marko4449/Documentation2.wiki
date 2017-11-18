@@ -131,6 +131,10 @@ Next we will create API keys for OpenNMS. Admin > API keys. Add a name and creat
 
 vim /etc/opennms/opennms.properties
 
-Remove the comments from grafana hostname, port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit. Save it and restart OpenNMS.
+Remove the comments from grafana hostname(server $ip), port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit. Save it and restart OpenNMS.
+
+Now access the Web UI and do the following:
 
 admin > configure OpenNMS > Ops Board Configuration
+
+Add a new dashlet called Grafana.
