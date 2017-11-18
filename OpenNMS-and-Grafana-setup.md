@@ -1,3 +1,12 @@
+# Prerequisites
+
+Before adding OpenNMS and Grafana there are some packages that we must install.
+
+PostgreSQL
+Oracle JDK
+UFW
+Apache(for Grafana)
+
 ## Postgresql installation
 
 `apt-get install postgresql`
