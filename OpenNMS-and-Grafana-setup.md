@@ -151,7 +151,7 @@ Next we will create API keys for OpenNMS. Grafana logo > Admin > API keys. Add a
 
 Now we will add the key to the OpenNMS.
 
-vim /etc/opennms/opennms.properties
+`vim /etc/opennms/opennms.properties`
 
 Remove the comments from grafana hostname(server $ip), port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit. Save it and restart OpenNMS.
 
