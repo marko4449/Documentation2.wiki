@@ -44,3 +44,24 @@ Now we install Oracle JDK
 
 ## Installing OpenNMS
 
+Firstly we will add the OpenNMS repository to the /etc/apt/sources.list.d directory.
+
+vim /etc/apt/sources.list.d/opennms.list
+
+Adding the following lines
+
+deb http://debian.opennms.org stable main
+deb-src http://debian.opennms.org stable main
+
+Next is adding the OpenNMS key
+
+wget -O - http://debian.opennms.org/OPENNMS-GPG-KEY | apt-key add -
+
+now to update the repository list
+
+apt-get update
+
+and install OpenNMS
+
+apt-get install default-mta opennms
+
