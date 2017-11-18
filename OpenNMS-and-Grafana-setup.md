@@ -6,11 +6,9 @@ Firstly we will setup the postgresql.
 
 Then we have to allow root to access the database. This is done by editing the pg_hba.conf file in `/etc/postgresql/9.x/main/pg_hba.conf`. Next we will change the following lines
 
-`local   all         all                                         local`
-
-`host    all         all         127.0.0.1/32                    md5`
-
-`host    all         all         ::1/128                         md5`
+> local   all         all                                         local
+> host    all         all         127.0.0.1/32                    md5
+> host    all         all         ::1/128                         md5
 
 to
 
