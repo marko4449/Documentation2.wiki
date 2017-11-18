@@ -90,3 +90,24 @@ adding rules so we can access OpenNMS web UI, ssh and opening the ports for trap
 
 $ip:8980/opennms
 
+# Setting up Grafana for OpenNMS
+
+Firstly to use Grafana you need to have apache installed
+
+`apt-get install apache2`
+
+Then we download the Grafana package and unpack it.
+
+`wget https://s3-us-west-2.amazonaws.com/grafana-releases/release/grafana_4.6.2_amd64.deb`
+
+`sudo dpkg -i grafana_4.6.2_amd64.deb`
+
+enabling grafana to start at boot time and starting the server
+
+`systemctl start grafana-server`
+
+`systemctl enable grafana-server.service`
+
+
+
+
