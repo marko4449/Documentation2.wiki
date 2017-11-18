@@ -72,6 +72,7 @@ Now we start the opennms and enable it to start on boot
 
 `systemctl start opennms`
 
+
 ## Setting firewall
 
 installing ufw
@@ -84,3 +85,8 @@ adding rules so we can access OpenNMS web UI, ssh and opening the ports for trap
 `ufw allow ssh`
 `ufw allow 161`
 `ufw allow 162`
+
+## Accessing the Web UI
+
+$ip:8980/opennms
+
