@@ -119,4 +119,4 @@ Password:admin
 
 # Setting up Grafana for OpenNMS
 
-
+admin > configure OpenNMS > Ops Board Configuration
