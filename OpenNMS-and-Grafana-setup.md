@@ -82,8 +82,11 @@ installing ufw
 adding rules so we can access OpenNMS web UI, ssh and opening the ports for traps
 
 `ufw allow 8980`
+
 `ufw allow ssh`
+
 `ufw allow 161`
+
 `ufw allow 162`
 
 ## Accessing the Web UI
@@ -91,6 +94,7 @@ adding rules so we can access OpenNMS web UI, ssh and opening the ports for trap
 $ip:8980/opennms
 
 Username:admin
+
 Password:admin
 
 # Installing Grafana
@@ -114,7 +118,9 @@ enabling grafana to start at boot time and starting the server
 ## Accessing the Web UI
 
 $IP:3000
+
 Username:admin
+
 Password:admin
 
 # Setting up Grafana for OpenNMS
