@@ -1,6 +1,6 @@
 # OpenNMS install
 
-Firstly we will setup the postgresql.
+## Firstly we will setup the postgresql.
 
 `apt-get install postgresql`
 
@@ -23,4 +23,24 @@ to
 If this is done restart postgres and enable it to start on boot 
 
 `systemctl enable postgresql`
+
+## Installing Java
+
+Downloading the package to use the apt-get-repository command.
+
+`apt-get install software-properties-common`
+
+Adding the java repository
+
+`add-apt-repository "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main"`
+
+Next we update
+
+`apt-get update`
+
+Now we install Oracle JDK
+
+`apt-get install oracle-java8-installer`
+
+## Installing OpenNMS
 
