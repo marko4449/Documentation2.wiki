@@ -131,6 +131,6 @@ Next we will create API keys for OpenNMS. Admin > API keys. Add a name and creat
 
 vim /etc/opennms/opennms.properties
 
-Remove the comments from grafana hostname, port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit and save.
+Remove the comments from grafana hostname, port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit. Save it and restart OpenNMS.
 
 admin > configure OpenNMS > Ops Board Configuration
