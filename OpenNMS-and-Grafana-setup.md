@@ -119,4 +119,18 @@ Password:admin
 
 # Setting up Grafana for OpenNMS
 
+Firstly add the OpenNMS plugin.
+
+grafana-cli plugins install opennms-datasource
+
+Then restart grafana and it should say that OpenNMS plugin is installed.
+
+Now add a data source. Give it a name, choose the type to be OpenNMS, insert the OpenNMS URL, access stays proxy, authentication basic auth lastly add the username and password.
+
+Next we will create API keys for OpenNMS. Admin > API keys. Add a name and create dont forget to write it down somewhere. Now we will add the key to the OpenNMS.
+
+vim /etc/opennms/opennms.properties
+
+Remove the comments from grafana hostname, port, apikey(also add the api key to this line), protocol, timeout, dashboardlimit and save.
+
 admin > configure OpenNMS > Ops Board Configuration
