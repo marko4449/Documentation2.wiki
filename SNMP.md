@@ -130,3 +130,7 @@ for the availablity view on the start page its <normal>99.99</normal>  &  <warni
 ### refresh rate change for nodes going up and down
 
 `vim /etc/opennms/poller-configuration.xml`
+
+### adding a pile of mib files
+
+/var/lib/opennms/mibs/pending
