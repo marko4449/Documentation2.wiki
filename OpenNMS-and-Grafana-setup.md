@@ -32,6 +32,8 @@ to
 
 If this is done restart postgres and enable it to start on boot 
 
+`systemctl restart postgresql`
+
 `systemctl enable postgresql`
 
 ## Installing Java
@@ -51,6 +53,12 @@ Next we update
 Now we install Oracle JDK
 
 `apt-get install oracle-java8-installer`
+
+Setup Oracle Java8 to be the default Java VM
+
+`apt-get install oracle-java8-set-default`
+
+`usr/share/opennms/bin/runjava -s`
 
 ## Installing OpenNMS
 
