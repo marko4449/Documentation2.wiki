@@ -1,4 +1,4 @@
-
+## Cobbler
 
 changing cobbler password
 
@@ -27,3 +27,9 @@ debian and ubuntu hostname force
 If theres a problem with the hostname setup then go to /var/lib/tftpd/$file
 
 and find the hostname line to change or otherwise go to webui system and set the hostname there.
+
+## Ansible
+
+Pinging the windows host
+
+ansible windows -m win_ping
