@@ -33,3 +33,7 @@ and find the hostname line to change or otherwise go to webui system and set the
 Pinging the windows host
 
 ansible windows -m win_ping
+
+## syslinux and wds
+
+https://www.vcritical.com/2011/06/peaceful-coexistence-wds-and-linux-pxe-servers/
