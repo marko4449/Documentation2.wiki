@@ -37,3 +37,7 @@ ansible windows -m win_ping
 ## syslinux and wds
 
 https://www.vcritical.com/2011/06/peaceful-coexistence-wds-and-linux-pxe-servers/
+
+## lingid
+
+https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v
