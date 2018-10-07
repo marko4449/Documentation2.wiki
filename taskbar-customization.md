@@ -1,21 +1,21 @@
 import-startlayout -layoutpath .\taskbar.xml -mountpath C:\
 
-<?xml version="1.0" encoding="utf-8"?>
-<LayoutModificationTemplate
-    xmlns="http://schemas.microsoft.com/Start/2014/LayoutModification"
-    xmlns:defaultlayout="http://schemas.microsoft.com/Start/2014/FullDefaultLayout"
-    xmlns:start="http://schemas.microsoft.com/Start/2014/StartLayout"
-    xmlns:taskbar="http://schemas.microsoft.com/Start/2014/TaskbarLayout"
-    Version="1">
-  <CustomTaskbarLayoutCollection PinListPlacement="Replace">
-    <defaultlayout:TaskbarLayout>
-      <taskbar:TaskbarPinList>
-        <taskbar:DesktopApp DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\System Tools\File Explorer.lnk" />
-        <taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE" />
-        <taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE" />
-        <taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE" />
-        <taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" />
-      </taskbar:TaskbarPinList>
-    </defaultlayout:TaskbarLayout>
-  </CustomTaskbarLayoutCollection>
-</LayoutModificationTemplate>
+`<?xml version="1.0" encoding="utf-8"?>`
+`<LayoutModificationTemplate`
+    `xmlns="http://schemas.microsoft.com/Start/2014/LayoutModification"`
+    `xmlns:defaultlayout="http://schemas.microsoft.com/Start/2014/FullDefaultLayout"`
+    `xmlns:start="http://schemas.microsoft.com/Start/2014/StartLayout"`
+    `xmlns:taskbar="http://schemas.microsoft.com/Start/2014/TaskbarLayout"`
+    `Version="1">`
+  `<CustomTaskbarLayoutCollection PinListPlacement="Replace">`
+    `<defaultlayout:TaskbarLayout>`
+      `<taskbar:TaskbarPinList>`
+        `<taskbar:DesktopApp DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\System Tools\File Explorer.lnk" />`
+        `<taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE" />`
+        `<taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE" />`
+        `<taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE" />`
+        `<taskbar:DesktopApp DesktopApplicationLinkPath="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" />`
+      `</taskbar:TaskbarPinList>`
+    `</defaultlayout:TaskbarLayout>`
+  `</CustomTaskbarLayoutCollection>`
+`</LayoutModificationTemplate>`
