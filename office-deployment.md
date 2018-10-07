@@ -4,15 +4,31 @@ Step 1: Install the 32-bit version of Office Business
 
     Copy and paste the following into a blank text file in Notepad:
 
-    <Configuration>
-      <Add OfficeClientEdition="32">
-        <Product ID="O365BusinessRetail">
-          <Language ID="en-us" />
-        </Product>
-      </Add>  
-    </Configuration>
+` <!-- Office 365 client configuration file sample. To be used for Office 365 ProPlus apps, `
+     `Office 365 Business apps, Project Pro for Office 365 and Visio Pro for Office 365. `
 
-    Note: The <Language ID> in the code above is for the English version "en-us". You need to change what's between those quotes if you want to download Office in a different language. If you're not sure what that is, use the URL for this topic to see your language ID, for example, "support.office.com/<this is your language ID>/article". In the text you just copied, replace "en-us" in this line, <Language ID="your language ID" />.
+     `For detailed information regarding configuration options visit: http://aka.ms/ODT. `
+     `To use the configuration file be sure to remove the comments`
+
+     `The following sample allows you to download and install the 32 bit version of the Office 365 ProPlus apps `
+     `and Visio Pro for Office 365 directly from the Office CDN using the Monthly Channel`
+     `settings  -->`
+
+`<Configuration>`
+
+  `<Add OfficeClientEdition="32" Channel="Monthly">`
+    `<Product ID="O365ProPlusRetail">`
+      `<Language ID="en-us" />`
+    `</Product>`
+    `<Product ID="ProjectProRetail">`
+      `<Language ID="en-us" />`
+    `</Product>`
+  `</Add>`
+   `<Display Level="None" AcceptEULA="TRUE" />`
+`</Configuration>`
+
+
+`    Note: The <Language ID> in the code above is for the English version "en-us". You need to change what's between those quotes if you want to download Office in a different language. If you're not sure what that is, use the URL for this topic to see your language ID, for example, "support.office.com/<this is your language ID>/article". In the text you just copied, replace "en-us" in this line, <Language ID="your language ID" />.`
 
     Save the file as installOfficeBusRet32.xml in the ODT folder.
 
